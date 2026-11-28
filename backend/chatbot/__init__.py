@@ -119,5 +119,7 @@ __all__ = [
     "get_project", 
     "list_projects", 
     "project_names", 
-    "resolve_project"
+    "resolve_project",
+    
+    "DATA_DIR"
 ]

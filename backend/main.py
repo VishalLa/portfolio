@@ -4,9 +4,11 @@ import os
 import asyncio
 import logging
 from contextlib import asynccontextmanager
+from pathlib import Path
 
 from fastapi import FastAPI, HTTPException, Request
 from fastapi.middleware.cors import CORSMiddleware
+from fastapi.responses import FileResponse
 
 from slowapi import Limiter, _rate_limit_exceeded_handler
 from slowapi.errors import RateLimitExceeded
@@ -18,6 +20,7 @@ from chatbot import (
     project_names,
     ChatResponse,
     ChatRequest,
+    DATA_DIR
 )
 
 from config import get_config
@@ -75,6 +78,43 @@ async def chat(
             status_code=502, 
             detail="The assistant is unavailable right now."
         )
+        
+
+@app.get("/get-resume")
+@limiter.limit(cfg.RATE_LIMIT)
+async def get_resume(request: Request) -> FileResponse:
+    RESUME_PATH = DATA_DIR / "Resume.pdf"
+    if not RESUME_PATH.is_file():
+        logger.error("Resume file missing at %s", RESUME_PATH)
+        raise HTTPException(
+            status_code=404, 
+            detail="Resume not found."
+        )
+
+    return FileResponse(
+        path=RESUME_PATH,
+        media_type="application/pdf",
+        filename="Vishal_Ladoiya_Resume.pdf",
+    )
+    
+    
+@app.get("/project-report")
+@limiter.limit(cfg.RATE_LIMIT)
+async def get_project_report(request: Request) -> FileResponse:
+    PATH = DATA_DIR / "project-report.pdf"
+    if not PATH.is_file():
+        logger.error("Project file missing at %s", PATH)
+        raise HTTPException(
+            status_code=404, 
+            detail="Resume not found."
+        )
+
+    return FileResponse(
+        path=PATH,
+        media_type="application/pdf",
+        filename="dlgenAI-project-report.pdf",
+    )
+
 
 if __name__ == "__main__":
     import uvicorn
