@@ -38,7 +38,7 @@ class Config(BaseModel):
     @field_validator("CORS_ORIGINS")
     @classmethod
     def _origins_not_empty(cls, v: list[str]) -> list[str]:
-        cleaned = [o.strip() for o in v if o.strip()]
+        cleaned = [origin.strip().rstrip("/") for origin in v if origin.strip()]
         if not cleaned:
             raise ValueError("CORS_ORIGINS is empty.")
         return cleaned

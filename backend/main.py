@@ -42,7 +42,7 @@ async def lifespan(app: FastAPI):
 app = FastAPI(title="My Portfolio Chatbot", lifespan=lifespan)
 app.state.limiter = limiter
 app.add_exception_handler(RateLimitExceeded, _rate_limit_exceeded_handler)
-app.middleware(
+app.add_middleware(
     CORSMiddleware,
     allow_origins=cfg.CORS_ORIGINS,
     allow_methods=["GET", "POST"],
@@ -56,7 +56,7 @@ async def health():
 
 
 @app.post("/chat", response_class=ChatResponse)
-@limiter.limt(cfg.RATE_LIMIT)
+@limiter.limit(cfg.RATE_LIMIT)
 async def chat(
     request: Request,
     req: ChatRequest

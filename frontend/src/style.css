@@ -1,0 +1,12 @@
+@import "tailwindcss";
+body{background:#faf8f5;background-image:radial-gradient(#cbd5e1 1px,transparent 1px);background-size:22px 22px;color:#18181b;font-family:'Space Grotesk',sans-serif}
+h1,h2,h3{font-family:'Space Grotesk',sans-serif;font-weight:700}
+.card{background:#fff;border:2px solid #18181b;box-shadow:6px 6px 0 #18181b;transition:transform .15s,box-shadow .15s}
+.card:hover{transform:translate(-2px,-2px);box-shadow:8px 8px 0 #18181b}
+.term{background:#0f172a;color:#e2e8f0;border-radius:10px;font-family:'JetBrains Mono',monospace;box-shadow:6px 6px 0 #18181b}
+.dots::before{content:'';display:block;width:12px;height:12px;border-radius:50%;background:#f87171;box-shadow:20px 0 #fbbf24,40px 0 #4ade80;margin:12px}
+.hand{font-family:'Caveat',cursive}
+.btn{border:2px solid #18181b;background:#fde047;padding:.4rem .9rem;font-weight:700;box-shadow:3px 3px 0 #18181b}
+.btn:active{transform:translate(2px,2px);box-shadow:1px 1px 0 #18181b}
+:focus-visible{outline:3px solid #2563eb;outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
