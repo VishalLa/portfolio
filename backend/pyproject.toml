@@ -9,4 +9,6 @@ dependencies = [
     "fastapi>=0.165.0",
     "langchain>=1.5.2",
     "langchain-openai>=1.8.5",
+    "slowapi>=0.1.10",
+    "uvicorn>=0.55.0",
 ]

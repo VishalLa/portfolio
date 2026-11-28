@@ -106,3 +106,18 @@ async def answer_question(req: ChatRequest) -> ChatResponse:
         answer=_text(msg=final),
         sources=list(sources.values())
     )
+
+__all__ = [
+    "answer_question",
+    "build_system_prompt",
+    
+    "ChatMessage",
+    "ChatRequest", 
+    "ChatResponse", 
+    "Source",
+    
+    "get_project", 
+    "list_projects", 
+    "project_names", 
+    "resolve_project"
+]
