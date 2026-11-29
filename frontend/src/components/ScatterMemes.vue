@@ -11,6 +11,16 @@ const memes = [
 </script>
 
 <template>
+  <div class="mx-auto grid max-w-5xl grid-cols-4 gap-2 px-4 pb-2 xl:hidden" aria-hidden="true">
+    <figure
+      v-for="meme in memes"
+      :key="`mobile-${meme.src}`"
+      class="min-w-0 rounded-lg border border-dashed border-zinc-400 bg-white/80 p-1 text-center"
+    >
+      <img :src="meme.src" alt="" class="h-14 w-full object-contain" />
+      <figcaption class="hand truncate text-xs">{{ meme.quote }}</figcaption>
+    </figure>
+  </div>
   <div class="absolute inset-0 z-20 hidden pointer-events-none xl:block" aria-hidden="true">
     <figure
       v-for="meme in memes"
