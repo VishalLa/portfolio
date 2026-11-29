@@ -2,15 +2,15 @@
 import { ref } from 'vue'
 const i = ref(0)
 const quotes = [
-  { text: 'Must be the water.', image: '/pit-wall/mustbewater.avif' },
-  { text: 'Simply lovely.', image: '' },
-  { text: 'GP2 engine! GP2!', image: '/pit-wall/gp2-engine.jpg' },
-  { text: 'El Plan.', image: '/pit-wall/el-plan.jpg' },
   { text: 'All the time you have to leave-a the space!', image: '/pit-wall/all-the-time-you-have-to-leave-the-saoce.gif' },
   { text: "You give me job i give you this", image: '/pit-wall/you-give-me-job-i-give-you-this.webp' },
+  { text: 'Simply lovely.', image: '' },
+  { text: 'Works on my machine.', image: '/pit-wall/it-works-on-my-machine.jpg' },
+  { text: 'GP2 engine! GP2!', image: '/pit-wall/gp2-engine.jpg' },
+  { text: 'Must be the water.', image: '/pit-wall/mustbewater.avif' },
+  { text: 'El Plan.', image: '/pit-wall/el-plan.jpg' },
   { text: 'We are checking...', image: '/pit-wall/we-are-checking.png' },
   { text: 'This is fine. (the dog, mid-deploy)', image: '/pit-wall/this-is-fine.jpg' },
-  { text: 'Works on my machine.', image: '/pit-wall/it-works-on-my-machine.jpg' },
   { text: 'FinSync is one of the biggest projects I have worked on.', image: '' },
   // { text: 'AI is just if-else statements.', image: '' },
 ]
