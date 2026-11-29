@@ -15,7 +15,7 @@ class Config(BaseModel):
     model_config = ConfigDict(arbitrary_types_allowed=True)
 
     API_KEY: SecretStr
-    BASE_URL: str = "https://api.sambanova.ai/v1"
+    BASE_URL: str = "https://api.groq.com/openai/v1"
     DEFAULT_MODEL: str = "gpt-oss-120b"
     CHAT_HISTORY_WINDOW: int = 5
 

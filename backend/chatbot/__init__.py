@@ -73,9 +73,9 @@ async def answer_question(req: ChatRequest) -> ChatResponse:
         ai = await llm_with_tools.ainvoke(message)
         
         if not ai.tool_calls:
-            return ChatRequest(
+            return ChatResponse(
                 answer=_text(ai),
-                source=list(sources.values())
+                sources=list(sources.values())
             )
             
         message.append(ai)

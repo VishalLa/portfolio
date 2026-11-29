@@ -55,7 +55,7 @@ async def health():
     return {"status": "ok"}
 
 
-@app.post("/chat", response_class=ChatResponse)
+@app.post("/chat", response_model=ChatResponse)
 @limiter.limit(cfg.RATE_LIMIT)
 async def chat(
     request: Request,
