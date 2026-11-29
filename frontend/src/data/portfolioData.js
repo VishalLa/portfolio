@@ -52,17 +52,12 @@ export const tires = [
   { name: 'Mediums', note: 'Workhorses', cls: 'bg-yellow-300', skills: ['LightGBM', 'XGBoost', 'Prophet', 'FAISS', 'Flask', 'Celery', 'Redis', 'Kubeflow', 'NetworkX'] },
   { name: 'Hards', note: 'Fundamentals', cls: 'bg-white', skills: ['Java', 'SQL', 'JavaScript', 'Linux', 'Git', 'Power BI', 'SQLAlchemy'] },
 ]
-export const quotes = [
-  'Must be the water.', 'Simply lovely.', 'GP2 engine! GP2!', 'El Plan.',
-  'All the time you have to leave-a the space!', "It's Friday then, it's Saturday, Sunday, what?!",
-  'We are checking...', 'This is fine. (the dog, mid-deploy)', 'Works on my machine.', 'AI is just if-else statements.',
-]
 export const margin = { c: 'Note to self: ship small, measure, then ship again.', m: 'Note to self: never deploy on Friday (ask Lando).' }
 export const contact = { c: 'Open to internships and full-time roles. Say hello.', m: 'Pit wall is open. Radio me.' }
 export const polaroids = [
   { src: '/memes/corporate-shinchan.png', caption: 'Me in my 20s walking into corporate standup', tilt: -1 },
   { src: '/memes/banana-nanami.jpeg', caption: 'Clocking out at 5:00 PM sharp (Banana Nanami approves)', tilt: 1 },
-  { src: '', caption: 'Me after my pipeline finishes training (Alonso São Paulo lawn chair vibes)', tilt: -1 },
+  { src: '/memes/fa9.jpg', caption: 'Me after my pipeline finishes training (Alonso São Paulo lawn chair vibes)', tilt: -1 },
 ]
 export const mockAnswers = {
   professional: ['I build ML pipelines, RAG chatbots and FastAPI backends. Connect the backend to get live answers.', 'FinSync is the project I am proudest of: a 5-stage reconciliation engine with a local LLM.'],

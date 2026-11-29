@@ -6,7 +6,7 @@ const open = ref(null)
 <template>
   <div class="grid gap-8 md:grid-cols-3">
     <button v-for="p in polaroids" :key="p.caption" class="card p-3 pb-5 text-left" :style="{ rotate: p.tilt + 'deg' }" @click="open = p" :aria-label="p.caption">
-      <img v-if="p.src" :src="p.src" :alt="p.caption" class="w-full aspect-square object-cover bg-zinc-100" />
+      <img v-if="p.src" :src="p.src" :alt="p.caption" class="w-full aspect-square object-contain bg-zinc-100" />
       <div v-else class="w-full aspect-square bg-zinc-100 grid place-items-center hand text-xl">Hand-drawn sketch coming soon</div>
       <p class="hand text-xl mt-3 leading-tight">{{ p.caption }}</p>
     </button>
